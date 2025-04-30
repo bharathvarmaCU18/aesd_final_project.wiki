@@ -8,7 +8,7 @@ This page provides an overview of Bharath's contribution to the AESD Final Proje
 
 ### Video Outline
 
-See [TODO: insert link to video]
+See https://drive.google.com/drive/folders/1BAehbXj5YXtWJpHpL4F6fmC-wWbj3m0H?usp=drive_link
 
 The video demonstrates:
 
