@@ -12,9 +12,8 @@ See [TODO: insert link to video]
 
 The video demonstrates:
 
-- Setup of widget X
-- Connect to widget X using widget Y
-- Show feature Z of Widget X
+- Setup of Yocto and build steps.
+- demonstration of live camera streaming and remote streaming on the QT app on Nano.
 
 ### Challenges
 
